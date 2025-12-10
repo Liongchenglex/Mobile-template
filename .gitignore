@@ -1,0 +1,21 @@
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+build/
+ios/Flutter/Generated.xcconfig
+ios/Runner/GeneratedPluginRegistrant.*
+
+# IntelliJ/VS Code
+.idea/
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Firebase configs (generated)
+lib/firebase_options.dart
+firebase_app_id_file.json
+*.plist
